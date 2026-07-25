@@ -1,0 +1,9 @@
+{
+  "name": "ai-studymate",
+  "version": "1.0.0",
+  "description": "AI StudyMate — turn your notes into summaries, quizzes, important questions, and a study plan.",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
