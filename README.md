@@ -9,8 +9,7 @@ Students spend hours re-reading long notes, manually writing quiz questions to t
 **[https://ai-studymate-two.vercel.app/)** ←
 
 ## 💻 GitHub Repo
-**[https://github.com/YOUR-USERNAME/ai-studymate](https://github.com/YOUR-USERNAME/ai-studymate)** ← replace with your real repo link
-
+**https://github.com/AliHasan307/ai-studymate**
 ---
 
 ## ✨ Features
