@@ -6,7 +6,7 @@ Students spend hours re-reading long notes, manually writing quiz questions to t
 ---
 
 ## 🔗 Live App
-**[https://YOUR-PROJECT-NAME.vercel.app](https://YOUR-PROJECT-NAME.vercel.app)** ← replace with your real deployed link after Step 3 below
+**[https://ai-studymate-two.vercel.app/)** ←
 
 ## 💻 GitHub Repo
 **[https://github.com/YOUR-USERNAME/ai-studymate](https://github.com/YOUR-USERNAME/ai-studymate)** ← replace with your real repo link
