@@ -93,7 +93,7 @@ module.exports = async function handler(req, res) {
         body: JSON.stringify({
           system_instruction: { parts: [{ text: SYSTEM_PROMPTS[mode] }] },
           contents: [{ role: 'user', parts: userParts }],
-          generationConfig: { temperature: 0.6, maxOutputTokens: mode === 'ocr' ? 4000 : 1200 }
+          generationConfig: { temperature: 0.6, maxOutputTokens: mode === 'ocr' ? 4000 : 7500 }
         })
       }
     );
