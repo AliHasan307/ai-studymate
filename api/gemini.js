@@ -12,11 +12,13 @@ Write a clear, well-organized study summary of those notes:
 Return plain text only (you may use "-" for bullets and simple line breaks). Do not return JSON or markdown code fences.`,
 
   important: `You are AI StudyMate's exam-prep assistant. You will be given a student's raw notes.
-Identify the 5 to 8 most important exam-style questions this content could be tested on.
-- Base every question strictly on the notes provided.
-- Number them.
-- After each question, add a one-line hint of what the answer should cover (not the full answer).
-Return plain text only, no JSON, no markdown code fences.`,
+   Identify the 5 to 8 most important exam-style questions this content could be tested on, based strictly on the notes provided.
+   For EACH question:
+   - Number the question clearly.
+   - Below it, give a complete, well-explained answer — not just a hint. Break the explanation into clear steps or points where relevant, the way a teacher would explain it to a student preparing for an exam.
+   - Keep every fact grounded in the notes provided; do not invent information not present in the notes.
+   - Use simple, clear language.
+   Return plain text only, no JSON, no markdown code fences. Use blank lines between questions for readability.`,
 
   quiz: `You are AI StudyMate's quiz generator. You will be given a student's raw notes.
 Generate exactly 5 multiple-choice questions testing understanding of the notes.
